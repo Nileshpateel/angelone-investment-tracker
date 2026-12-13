@@ -1,0 +1,735 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Angel One Investment Tracker</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .monthly-dropdown {
+      margin-top: 16px;
+      border: 1px solid #dbe2ea;
+      border-radius: 10px;
+      background: #fff;
+      overflow: hidden;
+    }
+
+    .monthly-dropdown summary {
+      cursor: pointer;
+      padding: 14px 18px;
+      font-weight: 600;
+      color: #1e3a8a;
+      background: #f8fafc;
+      list-style-position: inside;
+    }
+
+    .monthly-dropdown summary:hover {
+      background: #eef2ff;
+    }
+
+    .monthly-dropdown[open] summary {
+      border-bottom: 1px solid #dbe2ea;
+    }
+
+    .monthly-dropdown .table-container {
+      margin-top: 0;
+      border: 0;
+      border-radius: 0;
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="top-header">
+  <div>
+    <h1>Angel One Investment Tracker</h1>
+    <p>Investment &amp; Profit Management Dashboard</p>
+  </div>
+  <div class="date-display">10 Dec 2026</div>
+</header>
+
+<section class="account-section">
+  <div class="section-title">
+    <h2>Account Details</h2>
+  </div>
+
+  <div class="account-grid">
+    <div class="account-card">
+      <span>Full Name</span>
+      <strong>Nilesh Vamarao Patil</strong>
+    </div>
+
+    <div class="account-card">
+      <span>Client ID</span>
+      <strong>AJAD1057</strong>
+    </div>
+
+    <div class="account-card">
+      <span>PAN</span>
+      <strong>CRPPP6734G</strong>
+    </div>
+  </div>
+</section>
+
+<main>
+
+  <!-- FINANCIAL OVERVIEW -->
+  <section class="dashboard-section">
+    <div class="section-title">
+      <h2>Financial Overview</h2>
+      <p>Withdrawal summary through 10 December 2026</p>
+    </div>
+
+    <div class="summary-grid">
+
+      <div class="summary-card capital-card">
+        <span>Total Capital</span>
+        <strong>₹31,00,000</strong>
+        <small>Updated total capital</small>
+      </div>
+
+      <div class="summary-card profit-card">
+        <span>Total Profit</span>
+        <strong>₹8,36,380</strong>
+        <small>Withdrawal plus commission</small>
+      </div>
+
+      <div class="summary-card withdrawal-card">
+        <span>Total Withdrawn</span>
+        <strong>₹7,10,000</strong>
+        <small>September to December</small>
+      </div>
+
+      <div class="summary-card commission-card">
+        <span>Total Commission</span>
+        <strong>₹1,26,380</strong>
+        <small>17.80% of withdrawals</small>
+      </div>
+
+      <div class="summary-card net-card">
+        <span>Net Amount Received</span>
+        <strong>₹7,10,000</strong>
+        <small>Withdrawal amount received</small>
+      </div>
+
+      <div class="summary-card today-card">
+        <span>Today's P&amp;L</span>
+        <strong>Not provided</strong>
+        <small>Daily trading P&amp;L not included</small>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SEPTEMBER COLLECTION -->
+  <section class="data-section">
+    <div class="section-title">
+      <h2>September 2026 Collection</h2>
+      <p>Monthly withdrawal total: ₹1,95,000</p>
+    </div>
+
+    <div class="summary-grid">
+
+      <div class="summary-card withdrawal-card">
+        <span>Week 1</span>
+        <strong>₹40,000</strong>
+        <small>1–4 September</small>
+      </div>
+
+      <div class="summary-card withdrawal-card">
+        <span>Week 2</span>
+        <strong>₹40,000</strong>
+        <small>7–11 September</small>
+      </div>
+
+      <div class="summary-card withdrawal-card">
+        <span>Week 3</span>
+        <strong>₹40,000</strong>
+        <small>14–18 September</small>
+      </div>
+
+      <div class="summary-card withdrawal-card">
+        <span>Week 4</span>
+        <strong>₹40,000</strong>
+        <small>21–25 September</small>
+      </div>
+
+      <div class="summary-card profit-card">
+        <span>Week 5</span>
+        <strong>₹35,000</strong>
+        <small>28–30 September</small>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- OCTOBER COLLECTION -->
+  <section class="data-section">
+    <div class="section-title">
+      <h2>October 2026 Collection</h2>
+      <p>Through 30 October · ₹10,000 per eligible trading day</p>
+    </div>
+
+    <div class="summary-grid">
+
+      <div class="summary-card withdrawal-card">
+        <span>Eligible Trading Days</span>
+        <strong>20</strong>
+        <small>Weekends and 2 October excluded</small>
+      </div>
+
+      <div class="summary-card profit-card">
+        <span>October Collection</span>
+        <strong>₹2,00,000</strong>
+        <small>20 days × ₹10,000</small>
+      </div>
+
+      <div class="summary-card capital-card">
+        <span>Combined Collection</span>
+        <strong>₹3,95,000</strong>
+        <small>September plus October</small>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CAPITAL ALLOCATION -->
+  <section class="allocation-section">
+    <div class="section-title">
+      <h2>Capital Allocation</h2>
+      <p>₹31,00,000 Total Capital · ₹21,00,000 allocated below</p>
+    </div>
+
+    <!-- EQUITY INDICES -->
+    <div class="allocation-group">
+      <div class="group-header">
+        <div>
+          <h3>Equity Indices</h3>
+          <span>NIFTY + SENSEX</span>
+        </div>
+        <strong>₹8,00,000</strong>
+      </div>
+
+      <div class="allocation-items">
+
+        <div class="allocation-item">
+          <label>NIFTY</label>
+          <div class="allocation-input">
+            <input type="number" id="niftyPercent" value="50" min="0" max="100" onchange="updateAllocation()">
+            <span>%</span>
+          </div>
+          <strong id="niftyAmount">₹4,00,000</strong>
+        </div>
+
+        <div class="allocation-item">
+          <label>SENSEX</label>
+          <div class="allocation-input">
+            <input type="number" id="sensexPercent" value="50" min="0" max="100" onchange="updateAllocation()">
+            <span>%</span>
+          </div>
+          <strong id="sensexAmount">₹4,00,000</strong>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- PRECIOUS METALS -->
+    <div class="allocation-group">
+      <div class="group-header">
+        <div>
+          <h3>Precious Metals</h3>
+          <span>GOLD + SILVER</span>
+        </div>
+        <strong>₹8,00,000</strong>
+      </div>
+
+      <div class="allocation-items">
+
+        <div class="allocation-item">
+          <label>GOLD</label>
+          <div class="allocation-input">
+            <input type="number" id="goldPercent" value="50" min="0" max="100" onchange="updateAllocation()">
+            <span>%</span>
+          </div>
+          <strong id="goldAmount">₹4,00,000</strong>
+        </div>
+
+        <div class="allocation-item">
+          <label>SILVER</label>
+          <div class="allocation-input">
+            <input type="number" id="silverPercent" value="50" min="0" max="100" onchange="updateAllocation()">
+            <span>%</span>
+          </div>
+          <strong id="silverAmount">₹4,00,000</strong>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- OTHER COMMODITIES -->
+    <div class="allocation-group">
+      <div class="group-header">
+        <div>
+          <h3>Other Commodities</h3>
+          <span>CRUDE OIL, GOLD MINI, SILVER MINI, NATURAL GAS</span>
+        </div>
+        <strong>₹5,00,000</strong>
+      </div>
+
+      <div class="allocation-items">
+
+        <div class="allocation-item">
+          <label>CRUDE OIL</label>
+          <div class="allocation-input">
+            <input type="number" id="crudePercent" value="25" min="0" max="100" onchange="updateAllocation()">
+            <span>%</span>
+          </div>
+          <strong id="crudeAmount">₹1,25,000</strong>
+        </div>
+
+        <div class="allocation-item">
+          <label>GOLD MINI</label>
+          <div class="allocation-input">
+            <input type="number" id="goldMiniPercent" value="25" min="0" max="100" onchange="updateAllocation()">
+            <span>%</span>
+          </div>
+          <strong id="goldMiniAmount">₹1,25,000</strong>
+        </div>
+
+        <div class="allocation-item">
+          <label>SILVER MINI</label>
+          <div class="allocation-input">
+            <input type="number" id="silverMiniPercent" value="25" min="0" max="100" onchange="updateAllocation()">
+            <span>%</span>
+          </div>
+          <strong id="silverMiniAmount">₹1,25,000</strong>
+        </div>
+
+        <div class="allocation-item">
+          <label>NATURAL GAS</label>
+          <div class="allocation-input">
+            <input type="number" id="gasPercent" value="25" min="0" max="100" onchange="updateAllocation()">
+            <span>%</span>
+          </div>
+          <strong id="gasAmount">₹1,25,000</strong>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="allocation-group">
+      <div class="group-header">
+        <div>
+          <h3>Unallocated Capital</h3>
+          <span>Balance of updated total capital</span>
+        </div>
+        <strong>₹10,00,000</strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEPTEMBER WITHDRAWAL DETAILS -->
+  <section class="data-section">
+    <div class="section-title">
+      <h2>September Withdrawal Breakdown</h2>
+      <p>Monthly withdrawal: ₹1,95,000</p>
+    </div>
+
+    <details class="monthly-dropdown">
+      <summary>View September withdrawal details (15 entries)</summary>
+
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Withdrawal</th>
+              <th>Commission</th>
+              <th>Profit Amount</th>
+              <th>Net Received</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr><td>01 Sep 2026</td><td>₹15,000</td><td>₹2,670</td><td>₹17,670</td><td>₹15,000</td></tr>
+            <tr><td>02 Sep 2026</td><td>₹15,000</td><td>₹2,670</td><td>₹17,670</td><td>₹15,000</td></tr>
+            <tr><td>03 Sep 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+
+            <tr><td>07 Sep 2026</td><td>₹15,000</td><td>₹2,670</td><td>₹17,670</td><td>₹15,000</td></tr>
+            <tr><td>08 Sep 2026</td><td>₹15,000</td><td>₹2,670</td><td>₹17,670</td><td>₹15,000</td></tr>
+            <tr><td>09 Sep 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+
+            <tr><td>15 Sep 2026</td><td>₹15,000</td><td>₹2,670</td><td>₹17,670</td><td>₹15,000</td></tr>
+            <tr><td>16 Sep 2026</td><td>₹15,000</td><td>₹2,670</td><td>₹17,670</td><td>₹15,000</td></tr>
+            <tr><td>17 Sep 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+
+            <tr><td>21 Sep 2026</td><td>₹15,000</td><td>₹2,670</td><td>₹17,670</td><td>₹15,000</td></tr>
+            <tr><td>22 Sep 2026</td><td>₹15,000</td><td>₹2,670</td><td>₹17,670</td><td>₹15,000</td></tr>
+            <tr><td>23 Sep 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+
+            <tr><td>28 Sep 2026</td><td>₹15,000</td><td>₹2,670</td><td>₹17,670</td><td>₹15,000</td></tr>
+            <tr><td>29 Sep 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>30 Sep 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+
+            <tr>
+              <th>September Total</th>
+              <th>₹1,95,000</th>
+              <th>₹34,710</th>
+              <th>₹2,29,710</th>
+              <th>₹1,95,000</th>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
+  </section>
+
+  <!-- OCTOBER WITHDRAWAL DETAILS -->
+  <section class="data-section">
+    <div class="section-title">
+      <h2>October Withdrawal Breakdown</h2>
+      <p>1–30 October 2026 · Trading holidays excluded</p>
+    </div>
+
+    <details class="monthly-dropdown">
+      <summary>View October withdrawal details (20 entries)</summary>
+
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Withdrawal</th>
+              <th>Commission</th>
+              <th>Profit Amount</th>
+              <th>Net Received</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr><td>01 Oct 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>05 Oct 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>06 Oct 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>07 Oct 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>08 Oct 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>09 Oct 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>12 Oct 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>13 Oct 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>14 Oct 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>15 Oct 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>16 Oct 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>19 Oct 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>21 Oct 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>22 Oct 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>23 Oct 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>26 Oct 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>27 Oct 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>28 Oct 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>29 Oct 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>30 Oct 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+
+            <tr>
+              <th>October Total</th>
+              <th>₹2,00,000</th>
+              <th>₹35,600</th>
+              <th>₹2,35,600</th>
+              <th>₹2,00,000</th>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
+  </section>
+
+  <!-- NOVEMBER COLLECTION AND WITHDRAWAL DETAILS -->
+  <section class="data-section">
+    <div class="section-title">
+      <h2>November 2026 Collection</h2>
+      <p>Through 30 November · ₹10,000 per eligible trading day through 27 Nov; ₹15,000 on 30 Nov</p>
+    </div>
+
+    <div class="summary-grid">
+      <div class="summary-card withdrawal-card">
+        <span>Eligible Trading Days</span>
+        <strong>19</strong>
+        <small>18 days through 27 Nov; 30 Nov included. Weekends and 10 &amp; 24 Nov holidays excluded</small>
+      </div>
+      <div class="summary-card profit-card">
+        <span>November Collection</span>
+        <strong>₹1,95,000</strong>
+        <small>18 × ₹10,000 + 1 × ₹15,000</small>
+      </div>
+    </div>
+
+    <details class="monthly-dropdown">
+      <summary>View November withdrawal details (19 entries)</summary>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr><th>Date</th><th>Withdrawal</th><th>Commission</th><th>Profit Amount</th><th>Net Received</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>02 Nov 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>03 Nov 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>04 Nov 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>05 Nov 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>06 Nov 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>09 Nov 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>11 Nov 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>12 Nov 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>13 Nov 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>16 Nov 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>17 Nov 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>18 Nov 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>19 Nov 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>20 Nov 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>23 Nov 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>25 Nov 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>26 Nov 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>27 Nov 2026</td><td>₹10,000</td><td>₹1,780</td><td>₹11,780</td><td>₹10,000</td></tr>
+            <tr><td>30 Nov 2026</td><td>₹15,000</td><td>₹2,670</td><td>₹17,670</td><td>₹15,000</td></tr>
+
+            <tr>
+              <th>November Total</th>
+              <th>₹1,95,000</th>
+              <th>₹34,710</th>
+              <th>₹2,29,710</th>
+              <th>₹1,95,000</th>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
+  </section>
+
+  <!-- DECEMBER COLLECTION AND WITHDRAWAL DETAILS -->
+  <section class="data-section">
+    <div class="section-title">
+      <h2>December 2026 Collection</h2>
+      <p>Through 10 December · ₹15,000 per eligible trading day from 28 November onward</p>
+    </div>
+    <div class="summary-grid">
+      <div class="summary-card withdrawal-card">
+        <span>Eligible Trading Days</span>
+        <strong>8</strong>
+        <small>01–10 December; weekends excluded</small>
+      </div>
+      <div class="summary-card profit-card">
+        <span>December Collection</span>
+        <strong>₹1,20,000</strong>
+        <small>8 trading days × ₹15,000</small>
+      </div>
+    </div>
+    <details class="monthly-dropdown">
+      <summary>View December withdrawal details (8 entries)</summary>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr><th>Date</th><th>Withdrawal</th><th>Commission</th><th>Profit Amount</th><th>Net Received</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>01 Dec 2026</td><td>₹15,000</td><td>₹2,670</td><td>₹17,670</td><td>₹15,000</td></tr>
+            <tr><td>02 Dec 2026</td><td>₹15,000</td><td>₹2,670</td><td>₹17,670</td><td>₹15,000</td></tr>
+            <tr><td>10 Dec 2026</td><td>₹15,000</td><td>₹2,670</td><td>₹17,670</td><td>₹15,000</td></tr>
+            <tr><td>04 Dec 2026</td><td>₹15,000</td><td>₹2,670</td><td>₹17,670</td><td>₹15,000</td></tr>
+            <tr><td>07 Dec 2026</td><td>₹15,000</td><td>₹2,670</td><td>₹17,670</td><td>₹15,000</td></tr>
+            <tr><td>08 Dec 2026</td><td>₹15,000</td><td>₹2,670</td><td>₹17,670</td><td>₹15,000</td></tr>
+            <tr><td>09 Dec 2026</td><td>₹15,000</td><td>₹2,670</td><td>₹17,670</td><td>₹15,000</td></tr>
+            <tr><td>10 Dec 2026</td><td>₹15,000</td><td>₹2,670</td><td>₹17,670</td><td>₹15,000</td></tr>
+            <tr><th>December Total</th><th>₹1,20,000</th><th>₹21,360</th><th>₹1,41,360</th><th>₹1,20,000</th></tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
+  </section>
+
+  <!-- OVERALL COLLECTION SUMMARY -->
+  <section class="data-section">
+    <div class="section-title">
+      <h2>Overall Collection Summary</h2>
+      <p>September through 10 December 2026</p>
+    </div>
+
+    <div class="summary-grid">
+
+      <div class="summary-card withdrawal-card">
+        <span>Total Withdrawn</span>
+        <strong>₹7,10,000</strong>
+      </div>
+
+      <div class="summary-card commission-card">
+        <span>Total Commission</span>
+        <strong>₹1,26,380</strong>
+      </div>
+
+      <div class="summary-card profit-card">
+        <span>Total Profit</span>
+        <strong>₹8,36,380</strong>
+      </div>
+
+      <div class="summary-card net-card">
+        <span>Net Amount Received</span>
+        <strong>₹7,10,000</strong>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- DAILY P&L -->
+  <section class="data-section">
+    <div class="section-title">
+      <h2>Daily Profit / Loss</h2>
+      <p>Daily trading results have not been supplied</p>
+    </div>
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Profit</th>
+            <th>Loss</th>
+            <th>Net P&amp;L</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td colspan="4">
+              Daily profit/loss data not included in this fixed display.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- PROFIT CHART -->
+  <section class="chart-section">
+    <div class="section-title">
+      <h2>Profit Performance</h2>
+    </div>
+
+    <div class="chart-container">
+      <canvas id="profitChart"></canvas>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>Angel One Investment Tracker</p>
+  <span>Personal Investment Record · Fixed display through 10 December 2026</span>
+</footer>
+
+<!-- CHART LIBRARY -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+
+  // CAPITAL ALLOCATION CALCULATOR
+  function updateAllocation() {
+
+    const money = value =>
+      "₹" + Math.round(value).toLocaleString("en-IN");
+
+    const getPercent = id => {
+      const element = document.getElementById(id);
+      const value = Number(element.value) || 0;
+      return Math.max(0, Math.min(100, value));
+    };
+
+    document.getElementById("niftyAmount").textContent =
+      money(800000 * getPercent("niftyPercent") / 100);
+
+    document.getElementById("sensexAmount").textContent =
+      money(800000 * getPercent("sensexPercent") / 100);
+
+    document.getElementById("goldAmount").textContent =
+      money(800000 * getPercent("goldPercent") / 100);
+
+    document.getElementById("silverAmount").textContent =
+      money(800000 * getPercent("silverPercent") / 100);
+
+    document.getElementById("crudeAmount").textContent =
+      money(500000 * getPercent("crudePercent") / 100);
+
+    document.getElementById("goldMiniAmount").textContent =
+      money(500000 * getPercent("goldMiniPercent") / 100);
+
+    document.getElementById("silverMiniAmount").textContent =
+      money(500000 * getPercent("silverMiniPercent") / 100);
+
+    document.getElementById("gasAmount").textContent =
+      money(500000 * getPercent("gasPercent") / 100);
+  }
+
+
+  // MONTHLY PROFIT PERFORMANCE CHART
+  window.addEventListener("DOMContentLoaded", function () {
+
+    if (typeof Chart === "undefined") return;
+
+    const canvas = document.getElementById("profitChart");
+
+    if (!canvas) return;
+
+    new Chart(canvas, {
+      type: "bar",
+
+      data: {
+        labels: ["September 2026", "October 2026", "November 2026", "December through 10 Dec"],
+
+        datasets: [{
+          label: "Total Profit",
+
+          data: [229710, 235600, 229710, 141360],
+
+          backgroundColor: [
+            "#2563eb",
+            "#16a34a",
+            "#f59e0b"
+          ]
+        }]
+      },
+
+      options: {
+        responsive: true,
+
+        plugins: {
+          legend: {
+            display: true
+          },
+
+          tooltip: {
+            callbacks: {
+              label: function (context) {
+                return "₹" + context.raw.toLocaleString("en-IN");
+              }
+            }
+          }
+        },
+
+        scales: {
+          y: {
+            beginAtZero: true,
+
+            ticks: {
+              callback: function (value) {
+                return "₹" + Number(value).toLocaleString("en-IN");
+              }
+            }
+          }
+        }
+      }
+    });
+
+  });
+
+</script>
+
+</body>
+</html>
